@@ -10,8 +10,9 @@ Open the published guide, or grab files straight from `assets/`:
 
 ```
 assets/
-  svg/   source vector — use this wherever the medium allows
-  png/   rendered from vector at 4× and resampled down
+  svg/      the paddle mark — source vector
+  png/      the paddle mark, rendered from vector at 4× and resampled down
+  lockup/   mark + wordmark together, wordmark converted to outlines
 ```
 
 **Reach for SVG first.** Use PNG only where SVG isn't accepted (GitHub avatars, some print shops, older social tools).
@@ -22,6 +23,23 @@ assets/
 | Apple touch icon | `assets/png/paddle-salmon-on-fir-180.png` |
 | Favicon | `assets/png/paddle-salmon-on-fir-32.png` (and `-16`) |
 | Anything print or large | `assets/svg/paddle-salmon-on-fir.svg` |
+| Printer, embroiderer, sponsor banner | `assets/lockup/lockup-horizontal.svg` |
+
+## Lockups
+
+Mark and wordmark as one file. The wordmark is **converted to outlines**, so these
+render identically anywhere with no font to install or licence — hand them straight
+to a print shop.
+
+| File | Use |
+|---|---|
+| `lockup-horizontal` | Default, wherever there's width |
+| `lockup-stacked` | Narrow or square spaces |
+| `lockup-*-reverse` | On fir or any dark background |
+| `lockup-horizontal-mono-fir` | Single-ink: embroidery, screen print, stamps |
+
+Need PNG or PDF? Open the SVG in a browser and print to PDF, or export from any
+design tool. Ask for vector whenever a printer will take it.
 
 ## Colourways
 
